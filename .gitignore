@@ -1,0 +1,4 @@
+data/
+results/images_256.*
+results/features/
+__pycache__/
